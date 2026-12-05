@@ -1,0 +1,18 @@
+server:
+  address: 127.0.0.1
+  port: 8081
+
+spring:
+  application:
+    name: homework18-datastore
+  thymeleaf:
+    enabled: false
+  r2dbc:
+    url: ${CHAT_R2DBC_URL:r2dbc:postgresql://localhost:5430/demoDB}
+    username: ${CHAT_DB_USER:usr}
+    password: ${CHAT_DB_PASSWORD:pwd}
+  flyway:
+    url: ${CHAT_JDBC_URL:jdbc:postgresql://localhost:5430/demoDB}
+    user: ${CHAT_DB_USER:usr}
+    password: ${CHAT_DB_PASSWORD:pwd}
+    locations: classpath:/homework18/datastore/db/migration
