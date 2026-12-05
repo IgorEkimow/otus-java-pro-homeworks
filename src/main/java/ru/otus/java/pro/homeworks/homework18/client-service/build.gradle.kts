@@ -11,11 +11,8 @@ dependencies {
     implementation("org.springframework.boot:spring-boot-starter-webclient")
     implementation("com.fasterxml.jackson.core:jackson-databind")
     implementation (libs.findbugs.jsr305)
-
     implementation("org.webjars:webjars-locator-core")
     implementation(libs.webjars.socksjs)
     implementation(libs.webjars.stomp)
     implementation(libs.webjars.bootstrap)
 }
-
-

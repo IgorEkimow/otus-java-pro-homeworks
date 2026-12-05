@@ -1,12 +1,33 @@
-###
+### Сохранить сообщение в комнате 1
 POST http://localhost:8081/msg/1
 Accept: */*
 Content-Type: application/json
 Cache-Control: no-cache
 
 {
-  "messageStr": "rrrHieeee"
+  "messageStr": "Сообщение из комнаты 1"
 }
 
-###
+### Сохранить сообщение в комнате 2
+POST http://localhost:8081/msg/2
+Content-Type: application/json
+
+{
+  "messageStr": "Сообщение из комнаты 2"
+}
+
+### История обычной комнаты — только её сообщения
 GET http://localhost:8081/msg/1
+Accept: application/x-ndjson
+
+### Общая история комнаты 1408
+GET http://localhost:8081/msg/1408
+Accept: application/x-ndjson
+
+### Отправка в комнату 1408 запрещена — HTTP 403
+POST http://localhost:8081/msg/1408
+Content-Type: application/json
+
+{
+  "messageStr": "Это сообщение не должно сохраниться"
+}
