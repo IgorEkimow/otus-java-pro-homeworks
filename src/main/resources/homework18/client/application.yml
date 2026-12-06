@@ -1,0 +1,15 @@
+server:
+  address: 127.0.0.1
+  port: 8080
+
+spring:
+  application:
+    name: homework18-chat
+  thymeleaf:
+    enabled: false
+  web:
+    resources:
+      static-locations: classpath:/homework18/client/static/
+
+datastore:
+  url: http://localhost:8081
